@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LabFinal</string>
+    <string name="nametxt">Name:</string>
+    <string name="namefld">Enter your name</string>
+</resources>
